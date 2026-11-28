@@ -141,8 +141,8 @@ h1.title{font-family:var(--f-display);font-weight:700;font-size:1.5rem;margin:.1
 .card.flip .inner{transform:rotateY(180deg)}
 .face{position:absolute;inset:0;border-radius:18px;overflow:hidden;backface-visibility:hidden;border:1px solid var(--line);background:var(--surface);box-shadow:0 10px 30px rgba(0,0,0,.45)}
 .face.front{display:flex;flex-direction:column}
-.face.front .ph{flex:1;overflow:hidden;position:relative;background:radial-gradient(circle at 50% 30%,rgba(139,108,255,.12),transparent 70%),#0a0f1c}
-.face.front .ph img{width:100%;height:100%;object-fit:contain;padding:8px;filter:drop-shadow(0 10px 14px rgba(0,0,0,.5));display:block;transition:transform .5s}
+.face.front .ph{flex:1;overflow:hidden;position:relative;background:linear-gradient(180deg,#eef0f5,#ccd1db)}
+.face.front .ph img{width:100%;height:100%;object-fit:contain;padding:10px;filter:drop-shadow(0 9px 12px rgba(0,0,0,.22));display:block;transition:transform .5s}
 .card:hover .face.front .ph img{transform:scale(1.06)}
 .star{position:absolute;top:8px;right:8px;width:30px;height:30px;border-radius:50%;z-index:2;background:rgba(8,12,22,.55);border:1px solid var(--line);color:var(--muted);cursor:pointer;display:grid;place-items:center;transition:.2s;backdrop-filter:blur(4px)}
 .star:hover{color:var(--gold)} .star.on{color:var(--gold);border-color:var(--gold);box-shadow:0 0 12px rgba(255,209,95,.5)}
